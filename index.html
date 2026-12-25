@@ -329,10 +329,13 @@ body.fige{overflow:hidden}
 
 <section id="agence" style="padding-top:0"><div class="wrap">
 <style>
-.ag{display:grid;gap:26px;grid-template-columns:minmax(0,300px) minmax(0,1fr);align-items:center}
-.ag img{display:block;width:100%;height:auto;border-radius:14px}
-.ag h3{font-size:22px;margin:22px 0 4px}.ag p{margin:0 0 12px}.ag .fn{color:var(--muted)}
-@media(max-width:680px){.ag{grid-template-columns:minmax(0,1fr)}.ag img{max-width:320px}}
+.ag{display:grid;gap:26px;grid-template-columns:minmax(0,3fr) minmax(0,2fr);align-items:center}
+.ag img,.dir img{display:block;width:100%;height:auto;border-radius:14px}
+.ag p{margin:0 0 12px}.dirt{font-size:24px;margin:30px 0 14px}
+.dir{display:grid;gap:24px;grid-template-columns:repeat(2,minmax(0,300px))}
+.dir h4{font:700 20px/1.2 "Bricolage Grotesque",sans-serif;margin:12px 0 4px}.dir p{margin:0;color:var(--muted);font-size:16px;line-height:1.4}
+.crp{display:block;margin-top:14px;color:var(--muted);font-size:13px}
+@media(max-width:680px){.ag{grid-template-columns:minmax(0,1fr);gap:18px}.dir{gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))}.dir h4{font-size:18px}.dir p{font-size:15px}}
 .news{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(270px,100%),1fr))}
 .nw{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
 .nw[hidden]{display:none}.nw img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
@@ -341,12 +344,16 @@ body.fige{overflow:hidden}
 @media(min-width:760px){.nw.mag{display:grid;grid-template-columns:3fr 2fr;align-items:center}}
 </style>
 <h2>L’agence</h2>
-<div class="ag"><div><img src="img/directrice-2.jpg" width="1000" height="1250" loading="lazy" alt="La directrice générale de Focus Service, en veste grise"><small style="display:block;margin-top:6px;color:var(--muted);font-size:13px">Photo : Bassoundi Twenty Picture</small></div>
+<div class="ag"><div><img src="img/direction.jpg" width="1500" height="1000" loading="lazy" alt="La direction de Focus Service : M. Foutika Ray et Mme Kamba Eve Ndinga-Oba"></div>
 <div><p>Focus Service Immobilier est une agence de proximité, installée à Brazzaville depuis 2016.</p>
 <p>Nous vous accompagnons pour louer, acheter, vendre ou faire gérer un bien, que vous viviez au Congo ou à l’étranger.</p>
-<h3>Mme Kamba Eve Ndinga-Oba</h3>
-<p class="fn">Directrice générale<br>Vice-présidente de la Fédération des agents et courtiers immobiliers du Congo (FACIC)</p>
 <p>Rue Charles de Foucauld, centre-ville de Brazzaville</p></div></div>
+<h3 class="dirt">La direction</h3>
+<div class="dir">
+<div><img src="img/directrice-2.jpg" width="1000" height="1250" loading="lazy" alt="Mme Kamba Eve Ndinga-Oba, en veste grise"><h4>Mme Kamba Eve Ndinga-Oba</h4><p>Directrice générale<br>Vice-présidente de la Fédération des agents et courtiers immobiliers du Congo (FACIC)</p></div>
+<div><img src="img/associe.jpg" width="1000" height="1250" loading="lazy" alt="M. Foutika Ray à son bureau, en costume bleu"><h4>M. Foutika Ray</h4><p>Associé</p></div>
+</div>
+<small class="crp">Photos : Bassoundi Twenty Picture</small>
 </div></section>
 
 <section id="actualites" style="padding-top:0"><div class="wrap">
