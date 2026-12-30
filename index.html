@@ -1063,5 +1063,7 @@ let x0=null,y0=0;$("vs2").addEventListener("touchstart",e=>{x0=/INPUT|VIDEO/.tes
 $("vs2").addEventListener("touchend",e=>{if(x0===null)return;const t=e.changedTouches[0],dx=t.clientX-x0;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(t.clientY-y0))montre(n+(dx<0?1:-1));x0=null});
 }
 </script>
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
+<script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
